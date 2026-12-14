@@ -1,0 +1,16 @@
+tool,type,version,judgment_rules_complete_of_13,judgment_rules_partial,other_ACT_rules_complete_of_74
+@accesslint/core,Automated tool,0.21.0,0,0,5
+Alfa (semi-automated),Semi-automated tool,0.118.0,5,0,49
+Alfa (fully automated),Automated tool,0.118.0,0,3,30
+Axe-core,Automated tool,4.14.1,0,1,35
+Axe DevTools Pro,Semi-automated tool,4.37.1,2,5,36
+ember-template-lint,Linter,5.5.1,0,2,0
+Equal Access Accessibility Checker,Automated tool,3.1.42-rc.0,0,0,23
+QualWeb,Automated tool,3.0.0,0,2,32
+SortSite,Automated tool,2026.62,1,0,42
+Total Validator (+Browser),Automated tool,17.4.0,0,1,43
+Total Validator,Linter,17.4.0,0,1,38
+Trusted Tester,Test methodology,5.1,5,1,6
+UsableNet AQA - WCAG 2.2 AA Auto,Automated tool,2026.03 1.0.2,3,0,35
+UsableNet AQA - WCAG 2.2 AA Semi-auto,Semi-automated tool,2026.03 1.0.2,11,0,47
+Webmate Accessibility Workbench,Automated tool,,8,1,40

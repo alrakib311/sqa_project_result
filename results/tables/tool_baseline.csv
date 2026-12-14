@@ -1,0 +1,5 @@
+tool,version,cases,problems_detected,accuracy,precision,recall,f1,fpr,flagged_for_manual_review,problems_among_flagged,recall_if_flags_reviewed
+Axe-core,4.14.1,165,0 of 49,0.6909090909090909,0.0,0.0,,0.017241379310344827,10,5,0.10204081632653061
+Alfa (fully automated),0.118.0,165,0 of 49,0.703030303030303,,0.0,,0.0,44,17,0.3469387755102041
+QualWeb,3.0.0,165,0 of 49,0.6909090909090909,0.0,0.0,,0.017241379310344827,31,13,0.2653061224489796
+Equal Access Accessibility Checker,3.1.42-rc.0,165,0 of 49,0.6909090909090909,0.0,0.0,,0.017241379310344827,0,0,0.0

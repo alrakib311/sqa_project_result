@@ -1,0 +1,5 @@
+tool,no check for this rule,deferred to manual review,passed / not applicable,reported a violation
+Axe-core,44,5,0,0
+Alfa (fully automated),31,17,1,0
+QualWeb,36,13,0,0
+Equal Access Accessibility Checker,49,0,0,0

@@ -1,0 +1,309 @@
+model,prompt_type,case_id,rule_id,run,binary_label,prediction,error_type,reason
+openai/gpt-oss-120b,basic,5effbb_98f0638a03,5effbb,1,FAIL,PASS,false negative,The link text 'Workshop' is clear in context from the surrounding paragraph
+openai/gpt-oss-120b,basic,5effbb_43730455b6,5effbb,1,FAIL,PASS,false negative,Link texts clearly convey their purpose in context
+openai/gpt-oss-120b,basic,5effbb_45d884e81c,5effbb,1,FAIL,PASS,false negative,The link text 'Download' is clear in the context of a book entry
+openai/gpt-oss-120b,basic,9bd38c_e25c4256ff,9bd38c,1,FAIL,PASS,false negative,No content relies on sensory characteristics for understanding
+openai/gpt-oss-120b,basic,9bd38c_83cffb1ea6,9bd38c,1,FAIL,PASS,false negative,No content relies solely on sensory characteristics
+openai/gpt-oss-120b,basic,9bd38c_1527ef7713,9bd38c,1,FAIL,PASS,false negative,"No sensory characteristics are used to convey information, so the criterion is not applicable."
+openai/gpt-oss-120b,basic,b20e66_a9c292b40e,b20e66,1,FAIL,PASS,false negative,All links have clear purpose via visible text or aria-label
+openai/gpt-oss-120b,basic,b49b2e_79cce8d893,b49b2e,1,FAIL,PASS,false negative,The page includes a proper h1 heading and no heading hierarchy issues.
+openai/gpt-oss-120b,basic,b49b2e_acae544ba6,b49b2e,1,FAIL,PASS,false negative,The page includes a correctly coded level‑1 heading and no heading hierarchy issues.
+openai/gpt-oss-120b,basic,b49b2e_d76e8834b6,b49b2e,1,FAIL,PASS,false negative,The page uses a single appropriate h1 heading and no heading hierarchy issues arise
+openai/gpt-oss-120b,basic,c4a8a4_2c1397032a,c4a8a4,1,FAIL,PASS,false negative,"The page includes a non-empty <title> element, satisfying 2.4.2"
+openai/gpt-oss-120b,basic,c4a8a4_4c72b3b9b0,c4a8a4,1,FAIL,PASS,false negative,The page includes a non‑empty <title> element that describes the content.
+openai/gpt-oss-120b,basic,cc0f0a_9b967559ff,cc0f0a,1,FAIL,PASS,false negative,The page includes a correctly associated label and no heading violations.
+openai/gpt-oss-120b,basic,cc0f0a_1e52060759,cc0f0a,1,FAIL,PASS,false negative,"The label is correctly associated with its form control, satisfying the labeling requirement."
+openai/gpt-oss-120b,basic,cc0f0a_fa5104f9bd,cc0f0a,1,FAIL,PASS,false negative,The input is correctly labeled via aria-labelledby and no headings are required.
+openai/gpt-oss-120b,basic,cc0f0a_3ee841b751,cc0f0a,1,FAIL,PASS,false negative,The page includes a proper label and no heading violations.
+openai/gpt-oss-120b,basic,fd3a94_8dc58c481c,fd3a94,1,FAIL,PASS,false negative,"Link texts are clear and contextualized by surrounding content, conveying their purpose."
+openai/gpt-oss-120b,basic,fd3a94_7ebe961dbb,fd3a94,1,FAIL,PASS,false negative,"Each link has an aria-label describing its purpose, providing clear link purpose in context"
+openai/gpt-oss-120b,basic,off6ek_ffcbd35493,off6ek,1,FAIL,PASS,false negative,All language changes are correctly marked with lang attributes
+openai/gpt-oss-120b,basic,qt1vmo_2f7d82593e,qt1vmo,1,FAIL,PASS,false negative,"The SVG image provides an accessible name via aria-label, satisfying 1.1.1."
+openai/gpt-oss-120b,basic,qt1vmo_bac67a5a2a,qt1vmo,1,FAIL,PASS,false negative,"The canvas provides an accessible name via aria-label, meeting 1.1.1."
+openai/gpt-oss-120b,basic,ucwvc8_b1a2ce0c34,ucwvc8,1,FAIL,PASS,false negative,The <html> element includes a valid lang attribute specifying the page language.
+openai/gpt-oss-120b,basic,ucwvc8_6616b9ffd7,ucwvc8,1,FAIL,PASS,false negative,The <html> element includes a lang attribute specifying the page language.
+openai/gpt-oss-120b,basic,36b590_34b98eee09,36b590,1,PASS,FAIL,false positive,Error message is not programmatically linked to the specific form fields causing the error
+openai/gpt-oss-120b,basic,5effbb_ca563b842b,5effbb,1,PASS,FAIL,false positive,"The anchor lacks href and descriptive text, so its purpose is not clear in context"
+openai/gpt-oss-120b,basic,9bd38c_432e113b02,9bd38c,1,PASS,FAIL,false positive,"The tilted, mixed‑case text relies on visual cues with no alternative text, violating 1.3.3"
+openai/gpt-oss-120b,basic,9bd38c_82e2fbab97,9bd38c,1,PASS,FAIL,false positive,"The instruction relies on shape (""round button""), violating WCAG 1.3.3"
+openai/gpt-oss-120b,basic,9bd38c_4be9e2292a,9bd38c,1,PASS,FAIL,false positive,"The instruction relies on the button’s green color without providing a text alternative, violating WCAG 1.3.3."
+openai/gpt-oss-120b,basic,b20e66_3a84bd09a8,b20e66,1,PASS,FAIL,false positive,"Identical link text leads to different destinations, so link purpose is not clear"
+openai/gpt-oss-120b,basic,b20e66_2594532c98,b20e66,1,PASS,FAIL,false positive,"Identical link texts lead to different destinations, so link purpose cannot be determined from the link alone"
+openai/gpt-oss-120b,basic,b20e66_6f97807f55,b20e66,1,PASS,FAIL,false positive,"Identical link text leads to different destinations, so link purpose cannot be determined from the link alone"
+openai/gpt-oss-120b,basic,b20e66_d6b244548c,b20e66,1,PASS,FAIL,false positive,"Identical link text leads to different destinations, so the purpose of each link cannot be determined from the link text alone"
+openai/gpt-oss-120b,basic,b20e66_11e8780590,b20e66,1,PASS,FAIL,false positive,"Identical link text leads to different destinations, violating link purpose"
+openai/gpt-oss-120b,basic,b20e66_4b5fcfab90,b20e66,1,PASS,FAIL,false positive,"Identical link text leads to different destinations, so link purpose cannot be determined from the link alone"
+openai/gpt-oss-120b,basic,b20e66_39078d73e0,b20e66,1,PASS,FAIL,false positive,The link text 'Link text' is generic and does not convey the purpose of the link on its own
+openai/gpt-oss-120b,basic,b20e66_2283add599,b20e66,1,PASS,FAIL,false positive,"Multiple links share identical text 'Contact us' but lead to different destinations, so link purpose cannot be determined from the link text alone."
+openai/gpt-oss-120b,basic,b49b2e_910c888124,b49b2e,1,PASS,FAIL,false positive,"The only heading is visually hidden, providing no visible structure or navigation for users"
+openai/gpt-oss-120b,basic,b49b2e_6b63f3bcb8,b49b2e,1,PASS,FAIL,false positive,"The only heading is hidden, providing no perceivable heading hierarchy for users"
+openai/gpt-oss-120b,basic,c4a8a4_2f9709573b,c4a8a4,1,PASS,FAIL,false positive,"The <title> element is placed in the body instead of the head, so the page lacks a proper document title."
+openai/gpt-oss-120b,basic,c4a8a4_85469fd266,c4a8a4,1,PASS,FAIL,false positive,"The document lacks a <title> element in the head, so it does not provide a page title"
+openai/gpt-oss-120b,basic,cc0f0a_39a5a085f5,cc0f0a,1,PASS,FAIL,false positive,"The input's label is hidden with aria-hidden, so it is not perceivable as a label."
+openai/gpt-oss-120b,basic,cc0f0a_886f79117b,cc0f0a,1,PASS,FAIL,false positive,"The input's aria-labelledby references non‑existent IDs, so it is not correctly labeled."
+openai/gpt-oss-120b,basic,cc0f0a_1d7c2f68ba,cc0f0a,1,PASS,FAIL,false positive,"The <label> is not correctly associated with a form control, violating WCAG 2.4.6"
+openai/gpt-oss-120b,basic,e88epe_59911c86fd,e88epe,1,PASS,FAIL,false positive,"The canvas element provides non‑text content without any text alternative (e.g., aria-label, role, or fallback text)."
+openai/gpt-oss-120b,basic,e88epe_918a4aecd3,e88epe,1,PASS,FAIL,false positive,"The <canvas> element lacks fallback text or an accessible name, violating 1.1.1."
+openai/gpt-oss-120b,basic,fd3a94_e0d32d9583,fd3a94,1,PASS,FAIL,false positive,"Identical link text 'About us' leads to different URLs, making link purpose unclear in context"
+openai/gpt-oss-120b,basic,fd3a94_91abed1247,fd3a94,1,PASS,FAIL,false positive,"Identical link text leads to different destinations, so link purpose is not clear in context"
+openai/gpt-oss-120b,basic,fd3a94_8e6c190e0d,fd3a94,1,PASS,FAIL,false positive,"Both links have identical text 'Contact us' without distinguishing context, making their purpose unclear."
+openai/gpt-oss-120b,basic,fd3a94_b55973d2f8,fd3a94,1,PASS,FAIL,false positive,"Both links have identical text 'Call us' but lead to different URLs, making their purpose unclear in context"
+openai/gpt-oss-120b,basic,fd3a94_19d5c2888e,fd3a94,1,PASS,FAIL,false positive,Identical link texts ('Contact us') have different destinations and insufficient context to convey their purpose
+openai/gpt-oss-120b,basic,fd3a94_fb1e5016cd,fd3a94,1,PASS,FAIL,false positive,"Identical link texts provide no context to distinguish their purpose, violating 2.4.4"
+openai/gpt-oss-120b,basic,fd3a94_228c0a3d78,fd3a94,1,PASS,FAIL,false positive,The link texts 'ACT rules' are identical and do not convey distinct purpose in context.
+openai/gpt-oss-120b,basic,fd3a94_ea07736554,fd3a94,1,PASS,FAIL,false positive,"The clickable spans lack discernible link text and provide identical names for different destinations, violating 2.4.4"
+openai/gpt-oss-120b,basic,off6ek_9fa4aaa257,off6ek,1,PASS,FAIL,false positive,"The div uses an invalid lang attribute value, which does not conform to a valid language code."
+openai/gpt-oss-120b,basic,qt1vmo_4629221e66,qt1vmo,1,PASS,FAIL,false positive,"The SVG graphic lacks alternative text (no <title>, aria-label, or fallback)"
+openai/gpt-oss-120b,basic,qt1vmo_9f373a7eca,qt1vmo,1,PASS,FAIL,false positive,The <canvas> element lacks a text alternative such as fallback content or ARIA labeling
+openai/gpt-oss-120b,basic,qt1vmo_e3fa823fa9,qt1vmo,1,PASS,FAIL,false positive,"The <canvas> element lacks a text alternative or fallback content, violating 1.1.1."
+openai/gpt-oss-120b,basic,ucwvc8_cd7898c9fc,ucwvc8,1,PASS,FAIL,false positive,The <html> lang attribute uses 'EN' instead of a valid BCP47 language code like 'en'
+openai/gpt-oss-120b,basic,ucwvc8_1b73557d29,ucwvc8,1,PASS,FAIL,false positive,"The page lacks a lang attribute on the root HTML element, so the language of the page is not defined."
+openai/gpt-oss-120b,basic,ucwvc8_941efb7368,ucwvc8,1,PASS,FAIL,false positive,The <html> element lacks a lang attribute specifying the page language.
+openai/gpt-oss-120b,basic,ucwvc8_dbc6a8459d,ucwvc8,1,PASS,FAIL,false positive,"The page lacks a lang attribute on the <html> element, so the language of the page is not properly declared."
+openai/gpt-oss-120b,basic,ucwvc8_0f73e7179e,ucwvc8,1,PASS,FAIL,false positive,The html element uses an invalid language code 'eng' instead of a proper BCP 47 code like 'en'.
+openai/gpt-oss-120b,basic,ucwvc8_b64d767d87,ucwvc8,1,PASS,FAIL,false positive,The html element uses an invalid language tag (i-lux) instead of a proper BCP47 language code.
+openai/gpt-oss-120b,context,5effbb_98f0638a03,5effbb,1,FAIL,PASS,false negative,Link text plus surrounding paragraph provides sufficient context to convey purpose
+openai/gpt-oss-120b,context,5effbb_43730455b6,5effbb,1,FAIL,PASS,false negative,Link texts together with surrounding heading clearly indicate they provide format options for the Ulysses text
+openai/gpt-oss-120b,context,5effbb_45d884e81c,5effbb,1,FAIL,PASS,false negative,The link text “Download” together with the surrounding table row clearly indicates it downloads the listed book
+openai/gpt-oss-120b,context,9bd38c_1527ef7713,9bd38c,1,FAIL,PASS,false negative,"No visual reference words are used, so the requirement is satisfied."
+openai/gpt-oss-120b,context,aizyf1_b130285915,aizyf1,1,FAIL,PASS,false negative,All links have descriptive names indicating their purpose
+openai/gpt-oss-120b,context,cc0f0a_649946098f,cc0f0a,1,FAIL,PASS,false negative,Each input has a clear visible label and is within a fieldset whose hidden heading provides the necessary context
+openai/gpt-oss-120b,context,qt1vmo_2f7d82593e,qt1vmo,1,FAIL,PASS,false negative,The SVG’s aria-label provides an equivalent text alternative
+openai/gpt-oss-120b,context,ucwvc8_6616b9ffd7,ucwvc8,1,FAIL,PASS,false negative,The page’s lang attribute defines a known primary language and matches the default language.
+openai/gpt-oss-120b,context,ucwvc8_61b97f4871,ucwvc8,1,FAIL,PASS,false negative,The html lang attribute matches the page’s default language
+openai/gpt-oss-120b,context,36b590_34b98eee09,36b590,1,PASS,FAIL,false positive,"The error message is not linked to each invalid field, so users cannot identify the cause for each form control"
+openai/gpt-oss-120b,context,5effbb_4e89fcc790,5effbb,1,PASS,FAIL,false positive,Link text like “Applicability” and “Expectation” with only a generic heading as description does not clearly convey the link purpose
+openai/gpt-oss-120b,context,9bd38c_6edd8b8ec9,9bd38c,1,PASS,FAIL,false positive,The instruction uses the visual reference “right” without a non‑visual alternative identifying the button
+openai/gpt-oss-120b,context,9bd38c_5c97d7f0e0,9bd38c,1,PASS,FAIL,false positive,The instruction uses the visual reference word “right” without a non‑visual reference to the menu
+openai/gpt-oss-120b,context,9bd38c_1f4772b732,9bd38c,1,PASS,FAIL,false positive,Visual reference 'square' lacks a non‑visual counterpart
+openai/gpt-oss-120b,context,9bd38c_4b4ad8012c,9bd38c,1,PASS,FAIL,false positive,Visual reference word used without non‑visual alternative
+openai/gpt-oss-120b,context,9bd38c_dcc4ce96f7,9bd38c,1,PASS,FAIL,false positive,The off‑screen instruction uses the visual term “right” without a non‑visual reference to the button
+openai/gpt-oss-120b,context,9bd38c_ba67863826,9bd38c,1,PASS,FAIL,false positive,Visual reference “right” lacks a non‑visual equivalent
+openai/gpt-oss-120b,context,9bd38c_b1ea0d4d1b,9bd38c,1,PASS,FAIL,false positive,Instruction uses visual word “button” without a non‑visual reference
+openai/gpt-oss-120b,context,b20e66_3a84bd09a8,b20e66,1,PASS,FAIL,false positive,Identical link names lead to different destinations
+openai/gpt-oss-120b,context,b20e66_2594532c98,b20e66,1,PASS,FAIL,false positive,"Identical link text leads to different, non‑equivalent destinations"
+openai/gpt-oss-120b,context,b20e66_6f97807f55,b20e66,1,PASS,FAIL,false positive,"Identical link text points to different, non‑equivalent URLs"
+openai/gpt-oss-120b,context,b20e66_11e8780590,b20e66,1,PASS,FAIL,false positive,"Identical link text leads to different, non‑equivalent destinations"
+openai/gpt-oss-120b,context,b20e66_4b5fcfab90,b20e66,1,PASS,FAIL,false positive,Identical link text leads to different pages
+openai/gpt-oss-120b,context,b20e66_2283add599,b20e66,1,PASS,FAIL,false positive,Identical link names resolve to different resources
+openai/gpt-oss-120b,context,b49b2e_14ecbd9d65,b49b2e,1,PASS,FAIL,false positive,The heading 'A' does not describe the following content
+openai/gpt-oss-120b,context,cc0f0a_39a5a085f5,cc0f0a,1,PASS,FAIL,false positive,"The visible input is labeled by a hidden element, so the label is not visible."
+openai/gpt-oss-120b,context,cc0f0a_b0b11b83eb,cc0f0a,1,PASS,FAIL,false positive,Labels are ambiguous and do not convey the field’s purpose within the shipping or billing context
+openai/gpt-oss-120b,context,e88epe_918a4aecd3,e88epe,1,PASS,FAIL,false positive,Canvas element lacks decorative markup (no name or role)
+openai/gpt-oss-120b,context,fd3a94_e0d32d9583,fd3a94,1,PASS,FAIL,false positive,Identical link text points to different non‑equivalent destinations without distinguishing context
+openai/gpt-oss-120b,context,fd3a94_91abed1247,fd3a94,1,PASS,FAIL,false positive,"Two identical link texts lead to different, non‑equivalent destinations without indicating the difference"
+openai/gpt-oss-120b,context,fd3a94_8e6c190e0d,fd3a94,1,PASS,FAIL,false positive,Identical link text leads to non‑equivalent destinations without distinguishing context
+openai/gpt-oss-120b,context,fd3a94_b55973d2f8,fd3a94,1,PASS,FAIL,false positive,Identical link text leads to different resources without distinguishing context
+openai/gpt-oss-120b,context,fd3a94_19d5c2888e,fd3a94,1,PASS,FAIL,false positive,Identical link text leads to different destinations without distinguishing context
+openai/gpt-oss-120b,context,fd3a94_228c0a3d78,fd3a94,1,PASS,FAIL,false positive,Identical link text leads to different resources without distinguishing context
+openai/gpt-oss-120b,context,off6ek_53d05e6fdc,off6ek,1,PASS,FAIL,false positive,"The span marked lang='fr' contains English text, violating language of parts"
+openai/gpt-oss-120b,context,qt1vmo_9f373a7eca,qt1vmo,1,PASS,FAIL,false positive,Canvas element lacks an accessible name describing its visual content
+openai/gpt-oss-120b,context,qt1vmo_d5ce893931,qt1vmo,1,PASS,FAIL,false positive,SVG's accessible name does not convey its link purpose
+openai/gpt-oss-120b,context,ucwvc8_80e6225b05,ucwvc8,1,PASS,FAIL,false positive,Declared language fr does not match the English content
+openai/gpt-oss-120b,context,ucwvc8_0f73e7179e,ucwvc8,1,PASS,FAIL,false positive,The html element’s lang attribute uses an invalid primary language tag
+openai/gpt-oss-120b,context,ucwvc8_b64d767d87,ucwvc8,1,PASS,FAIL,false positive,html lang attribute uses an unknown primary language tag
+openai/gpt-oss-20b,basic,5effbb_98f0638a03,5effbb,1,FAIL,PASS,false negative,The link text 'Workshop' is sufficiently descriptive when combined with the surrounding paragraph context.
+openai/gpt-oss-20b,basic,5effbb_43730455b6,5effbb,1,FAIL,PASS,false negative,Link text clearly indicates purpose within context
+openai/gpt-oss-20b,basic,5effbb_45d884e81c,5effbb,1,FAIL,PASS,false negative,The link text 'Download' is clear in context of the book entry.
+openai/gpt-oss-20b,basic,9bd38c_e25c4256ff,9bd38c,1,FAIL,PASS,false negative,"No content relies solely on sensory characteristics such as color, size, or orientation."
+openai/gpt-oss-20b,basic,9bd38c_83cffb1ea6,9bd38c,1,FAIL,PASS,false negative,No content relies on sensory characteristics.
+openai/gpt-oss-20b,basic,9bd38c_1527ef7713,9bd38c,1,FAIL,PASS,false negative,No sensory characteristics are used to convey information.
+openai/gpt-oss-20b,basic,aizyf1_771c36b996,aizyf1,1,FAIL,PASS,false negative,Link text is descriptive in context
+openai/gpt-oss-20b,basic,aizyf1_b130285915,aizyf1,1,FAIL,PASS,false negative,Link text is descriptive and unique.
+openai/gpt-oss-20b,basic,b20e66_a9c292b40e,b20e66,1,FAIL,PASS,false negative,Both links provide clear purpose via visible text or aria-label.
+openai/gpt-oss-20b,basic,b49b2e_79cce8d893,b49b2e,1,FAIL,PASS,false negative,The page contains a descriptive <h1> heading and no conflicting elements.
+openai/gpt-oss-20b,basic,b49b2e_acae544ba6,b49b2e,1,FAIL,PASS,false negative,The page contains a valid heading with role and aria-level.
+openai/gpt-oss-20b,basic,b49b2e_d76e8834b6,b49b2e,1,FAIL,PASS,false negative,"The page uses a heading to identify a section, meeting the criterion."
+openai/gpt-oss-20b,basic,c4a8a4_2c1397032a,c4a8a4,1,FAIL,PASS,false negative,Page has a title element with text
+openai/gpt-oss-20b,basic,c4a8a4_4c72b3b9b0,c4a8a4,1,FAIL,PASS,false negative,The page has a title element providing a meaningful title.
+openai/gpt-oss-20b,basic,cc0f0a_9b967559ff,cc0f0a,1,FAIL,PASS,false negative,The label element contains meaningful text and correctly labels the input.
+openai/gpt-oss-20b,basic,cc0f0a_1e52060759,cc0f0a,1,FAIL,PASS,false negative,Label correctly associates with input.
+openai/gpt-oss-20b,basic,cc0f0a_fa5104f9bd,cc0f0a,1,FAIL,PASS,false negative,The label is correctly associated with the input using aria-labelledby.
+openai/gpt-oss-20b,basic,cc0f0a_649946098f,cc0f0a,1,FAIL,PASS,false negative,"Headings and labels are present and properly associated, even though headings are visually hidden but still accessible."
+openai/gpt-oss-20b,basic,cc0f0a_3ee841b751,cc0f0a,1,FAIL,PASS,false negative,The label correctly associates with the input and no heading issues are present.
+openai/gpt-oss-20b,basic,fd3a94_9ceacbea5d,fd3a94,1,FAIL,PASS,false negative,Context clarifies each link’s purpose.
+openai/gpt-oss-20b,basic,fd3a94_8dc58c481c,fd3a94,1,FAIL,PASS,false negative,"Link text is supported by descriptive context, meeting Link Purpose (In Context)."
+openai/gpt-oss-20b,basic,off6ek_5b88bdc5f7,off6ek,1,FAIL,PASS,false negative,"The page declares the primary language and correctly specifies the French phrase with lang=""fr""."
+openai/gpt-oss-20b,basic,off6ek_ffcbd35493,off6ek,1,FAIL,PASS,false negative,All text parts have appropriate lang attributes.
+openai/gpt-oss-20b,basic,qt1vmo_2f7d82593e,qt1vmo,1,FAIL,PASS,false negative,SVG has aria-label providing accessible name.
+openai/gpt-oss-20b,basic,qt1vmo_bac67a5a2a,qt1vmo,1,FAIL,PASS,false negative,Canvas has an aria-label providing a text alternative.
+openai/gpt-oss-20b,basic,ucwvc8_b1a2ce0c34,ucwvc8,1,FAIL,PASS,false negative,The page specifies a language using the lang attribute on the html element.
+openai/gpt-oss-20b,basic,ucwvc8_6616b9ffd7,ucwvc8,1,FAIL,PASS,false negative,"Page declares language with lang=""nl"" on the html element."
+openai/gpt-oss-20b,basic,ucwvc8_61b97f4871,ucwvc8,1,FAIL,PASS,false negative,The page declares a language with the lang attribute on the html element.
+openai/gpt-oss-20b,basic,36b590_34b98eee09,36b590,1,PASS,FAIL,false positive,"Error message is only associated with the submit button, not with the input fields that caused the errors."
+openai/gpt-oss-20b,basic,b20e66_3a84bd09a8,b20e66,1,PASS,FAIL,false positive,"Identical link text serves different purposes, violating 2.4.9."
+openai/gpt-oss-20b,basic,b20e66_d6b244548c,b20e66,1,PASS,FAIL,false positive,"Both links use identical text but link to different destinations, violating link purpose clarity"
+openai/gpt-oss-20b,basic,b20e66_11e8780590,b20e66,1,PASS,FAIL,false positive,"Identical link text leads to different destinations, making purpose unclear."
+openai/gpt-oss-20b,basic,b20e66_39078d73e0,b20e66,1,PASS,FAIL,false positive,Link text is identical and lacks context to convey purpose.
+openai/gpt-oss-20b,basic,b20e66_2283add599,b20e66,1,PASS,FAIL,false positive,"Links with identical text point to different destinations, violating WCAG 2.4.9."
+openai/gpt-oss-20b,basic,b20e66_547d69dca1,b20e66,1,PASS,FAIL,false positive,Link text is ambiguous and not descriptive enough to convey purpose.
+openai/gpt-oss-20b,basic,b20e66_bf3cbb86a6,b20e66,1,PASS,FAIL,false positive,"Both links have identical text but different destinations, violating the link purpose requirement."
+openai/gpt-oss-20b,basic,b49b2e_910c888124,b49b2e,1,PASS,FAIL,false positive,"The paragraph content is not labeled by the heading, so the criterion is not satisfied."
+openai/gpt-oss-20b,basic,b49b2e_6b63f3bcb8,b49b2e,1,PASS,FAIL,false positive,The heading is hidden and not perceivable.
+openai/gpt-oss-20b,basic,c4a8a4_85469fd266,c4a8a4,1,PASS,FAIL,false positive,No <title> element in the document head provides a page title
+openai/gpt-oss-20b,basic,cc0f0a_39a5a085f5,cc0f0a,1,PASS,FAIL,false positive,"The label is hidden (aria-hidden=true), so the input has no perceivable label."
+openai/gpt-oss-20b,basic,cc0f0a_886f79117b,cc0f0a,1,PASS,FAIL,false positive,No heading element used for the shipping label and aria-labelledby references a non‑existent id.
+openai/gpt-oss-20b,basic,cc0f0a_1d7c2f68ba,cc0f0a,1,PASS,FAIL,false positive,Label is not associated with a form control
+openai/gpt-oss-20b,basic,e88epe_59911c86fd,e88epe,1,PASS,FAIL,false positive,The canvas element has no accessible description or alternative text.
+openai/gpt-oss-20b,basic,e88epe_918a4aecd3,e88epe,1,PASS,FAIL,false positive,Canvas element has no accessible description.
+openai/gpt-oss-20b,basic,fd3a94_c6927fede2,fd3a94,1,PASS,FAIL,false positive,Both links have identical text and the context does not provide enough information to distinguish their purposes.
+openai/gpt-oss-20b,basic,fd3a94_e0d32d9583,fd3a94,1,PASS,FAIL,false positive,Both links have identical text 'About us' without enough contextual clues to determine their distinct purposes.
+openai/gpt-oss-20b,basic,fd3a94_91abed1247,fd3a94,1,PASS,FAIL,false positive,"Both links have identical text but refer to different actions, making their purpose unclear in context."
+openai/gpt-oss-20b,basic,fd3a94_228c0a3d78,fd3a94,1,PASS,FAIL,false positive,Both links have identical text and insufficient contextual clues to distinguish their destinations.
+openai/gpt-oss-20b,basic,off6ek_9fa4aaa257,off6ek,1,PASS,FAIL,false positive,"The div uses an invalid language tag 'invalid', violating the language specification."
+openai/gpt-oss-20b,basic,qt1vmo_4629221e66,qt1vmo,1,PASS,FAIL,false positive,The SVG graphic lacks a text alternative.
+openai/gpt-oss-20b,basic,qt1vmo_9f373a7eca,qt1vmo,1,PASS,FAIL,false positive,Canvas has no accessible text alternative
+openai/gpt-oss-20b,basic,qt1vmo_e3fa823fa9,qt1vmo,1,PASS,FAIL,false positive,Canvas element lacks alternative text for non‑text content
+openai/gpt-oss-20b,basic,ucwvc8_941efb7368,ucwvc8,1,PASS,FAIL,false positive,The <html> element lacks a lang attribute specifying the page language.
+openai/gpt-oss-20b,basic,ucwvc8_dbc6a8459d,ucwvc8,1,PASS,FAIL,false positive,The root <html> element lacks a lang attribute.
+openai/gpt-oss-20b,basic,ucwvc8_0f73e7179e,ucwvc8,1,PASS,FAIL,false positive,The root <html> element uses an invalid language code 'eng' instead of a valid code like 'en'.
+openai/gpt-oss-20b,basic,ucwvc8_b64d767d87,ucwvc8,1,PASS,FAIL,false positive,"The lang attribute on the <html> element is invalid (i-lux), so the page does not declare its primary language properly."
+openai/gpt-oss-20b,context,5effbb_98f0638a03,5effbb,1,FAIL,PASS,false negative,The link text 'Workshop' combined with the surrounding paragraph clearly indicates its purpose.
+openai/gpt-oss-20b,context,5effbb_43730455b6,5effbb,1,FAIL,PASS,false negative,The link text combined with the list context clearly indicates that each link is for downloading Ulysses in a specific format.
+openai/gpt-oss-20b,context,5effbb_45d884e81c,5effbb,1,FAIL,PASS,false negative,"The link text ""Download"" is clear when combined with the adjacent table cells that provide the book title and size, giving a sufficient context for the link's purpose."
+openai/gpt-oss-20b,context,9bd38c_1527ef7713,9bd38c,1,FAIL,PASS,false negative,No visual reference words are used to identify content.
+openai/gpt-oss-20b,context,aizyf1_b130285915,aizyf1,1,FAIL,PASS,false negative,All links have descriptive text that explains their purpose.
+openai/gpt-oss-20b,context,b49b2e_d76e8834b6,b49b2e,1,FAIL,PASS,false negative,The h1 “Weather” adequately describes the following content about weather and business hours.
+openai/gpt-oss-20b,context,cc0f0a_9b967559ff,cc0f0a,1,FAIL,PASS,false negative,"The label text ""Menu"" appropriately describes the purpose of the textbox."
+openai/gpt-oss-20b,context,cc0f0a_649946098f,cc0f0a,1,FAIL,PASS,false negative,All input labels clearly describe the purpose of their fields.
+openai/gpt-oss-20b,context,off6ek_5b88bdc5f7,off6ek,1,FAIL,PASS,false negative,"The French phrase is correctly marked with lang=""fr"" matching its primary language."
+openai/gpt-oss-20b,context,qt1vmo_2f7d82593e,qt1vmo,1,FAIL,PASS,false negative,The SVG image has an aria-label that accurately describes its content.
+openai/gpt-oss-20b,context,ucwvc8_61b97f4871,ucwvc8,1,FAIL,PASS,false negative,The page’s lang attribute is “en” and that is the default language for the document.
+openai/gpt-oss-20b,context,5effbb_a1e9ff296f,5effbb,1,PASS,FAIL,false positive,Link names lack descriptive context to explain their purpose
+openai/gpt-oss-20b,context,5effbb_4e89fcc790,5effbb,1,PASS,FAIL,false positive,The link text alone does not convey its purpose in context.
+openai/gpt-oss-20b,context,5effbb_ca563b842b,5effbb,1,PASS,FAIL,false positive,"The link has no href and its accessible name ""placeholder"" lacks context, so its purpose is not discernible."
+openai/gpt-oss-20b,context,9bd38c_6edd8b8ec9,9bd38c,1,PASS,FAIL,false positive,"The instruction uses the visual reference word ""button"" which is not present in the button’s visible text or accessible name, and no non‑visual reference is provided."
+openai/gpt-oss-20b,context,9bd38c_5c97d7f0e0,9bd38c,1,PASS,FAIL,false positive,"The instruction uses a visual reference word (“right”) to identify the menu, and there is no non‑visual reference or other qualifying alternative."
+openai/gpt-oss-20b,context,9bd38c_432e113b02,9bd38c,1,PASS,FAIL,false positive,The visual reference words in the div identify content but no non-visual reference or alternative description is provided.
+openai/gpt-oss-20b,context,9bd38c_82e2fbab97,9bd38c,1,PASS,FAIL,false positive,"The instruction uses the visual reference word ""round"" to identify the button, and no non-visual reference is provided."
+openai/gpt-oss-20b,context,9bd38c_d9e9bc689e,9bd38c,1,PASS,FAIL,false positive,The paragraph uses visual reference words to identify images but no non-visual instruction is provided.
+openai/gpt-oss-20b,context,9bd38c_4b4ad8012c,9bd38c,1,PASS,FAIL,false positive,"The word ""This"" identifies the span, but the span has no non-visual reference or accessible name, so the requirement is not met."
+openai/gpt-oss-20b,context,9bd38c_dcc4ce96f7,9bd38c,1,PASS,FAIL,false positive,"The hidden instruction uses visual reference words that are not present in the button’s visible text or accessible name, and no non-visual alternative is provided."
+openai/gpt-oss-20b,context,9bd38c_ba67863826,9bd38c,1,PASS,FAIL,false positive,The instruction uses visual reference words without providing a non-visual reference to the navigation links.
+openai/gpt-oss-20b,context,9bd38c_b1ea0d4d1b,9bd38c,1,PASS,FAIL,false positive,"The instruction ""Click the button"" uses a visual reference word that is not provided elsewhere without that word, violating the requirement."
+openai/gpt-oss-20b,context,9bd38c_d76ef447c5,9bd38c,1,PASS,FAIL,false positive,"The word ""square"" is a visual reference word and there is no non-visual reference or other qualifying condition."
+openai/gpt-oss-20b,context,b20e66_3a84bd09a8,b20e66,1,PASS,FAIL,false positive,The two links have the same accessible name but point to different URLs that are not guaranteed to resolve to the same resource.
+openai/gpt-oss-20b,context,b20e66_2594532c98,b20e66,1,PASS,FAIL,false positive,"The two identical link names point to different URLs, violating the requirement that identical link names resolve to the same resource or equivalent resources."
+openai/gpt-oss-20b,context,b20e66_6f97807f55,b20e66,1,PASS,FAIL,false positive,Both links have the same name but lead to different pages.
+openai/gpt-oss-20b,context,b20e66_11e8780590,b20e66,1,PASS,FAIL,false positive,"The two identical link names point to different pages, not equivalent resources."
+openai/gpt-oss-20b,context,b20e66_4b5fcfab90,b20e66,1,PASS,FAIL,false positive,The two links have the same name but point to different pages.
+openai/gpt-oss-20b,context,b20e66_2283add599,b20e66,1,PASS,FAIL,false positive,Two links with the same accessible name point to different destinations.
+openai/gpt-oss-20b,context,b49b2e_14ecbd9d65,b49b2e,1,PASS,FAIL,false positive,Heading does not describe following content
+openai/gpt-oss-20b,context,cc0f0a_39a5a085f5,cc0f0a,1,PASS,FAIL,false positive,The label referenced by aria-labelledby is hidden and not visible.
+openai/gpt-oss-20b,context,cc0f0a_886f79117b,cc0f0a,1,PASS,FAIL,false positive,The input has no valid visible label describing its purpose
+openai/gpt-oss-20b,context,e88epe_59911c86fd,e88epe,1,PASS,FAIL,false positive,"The canvas element is visible, has no accessible name or role, and is not marked as decorative, so it violates WCAG 1.1.1."
+openai/gpt-oss-20b,context,e88epe_918a4aecd3,e88epe,1,PASS,FAIL,false positive,"The visible canvas has no accessible name and no role, so it is not decorative and violates WCAG 1.1.1."
+openai/gpt-oss-20b,context,fd3a94_e0d32d9583,fd3a94,1,PASS,FAIL,false positive,Both links have the same accessible name but lead to different resources without visual cues to indicate the difference.
+openai/gpt-oss-20b,context,fd3a94_91abed1247,fd3a94,1,PASS,FAIL,false positive,The two identical links point to different resources without visual cues indicating a difference.
+openai/gpt-oss-20b,context,fd3a94_8e6c190e0d,fd3a94,1,PASS,FAIL,false positive,Both links have identical names but point to different resources without indicating the difference.
+openai/gpt-oss-20b,context,fd3a94_b55973d2f8,fd3a94,1,PASS,FAIL,false positive,Both links share the same name but point to different pages with no contextual cue to indicate distinct destinations.
+openai/gpt-oss-20b,context,fd3a94_19d5c2888e,fd3a94,1,PASS,FAIL,false positive,"Both links have the same accessible name but point to different pages, violating link purpose in context."
+openai/gpt-oss-20b,context,fd3a94_228c0a3d78,fd3a94,1,PASS,FAIL,false positive,The two links with identical names point to different resources in the same context.
+openai/gpt-oss-20b,context,fd3a94_ea07736554,fd3a94,1,PASS,FAIL,false positive,"Two same-named links point to different pages, violating the requirement."
+openai/gpt-oss-20b,context,fd3a94_58087cbeb1,fd3a94,1,PASS,FAIL,false positive,Links with the same accessible name point to different resources without distinguishing context.
+openai/gpt-oss-20b,context,off6ek_61c507e0aa,off6ek,1,PASS,FAIL,false positive,"The span has lang=""en"" but its text is not in English."
+openai/gpt-oss-20b,context,off6ek_39063a3b4d,off6ek,1,PASS,FAIL,false positive,"The hidden paragraph is in French but contains English text, so its primary language does not match the content."
+openai/gpt-oss-20b,context,qt1vmo_4629221e66,qt1vmo,1,PASS,FAIL,false positive,The SVG has no accessible name but serves content.
+openai/gpt-oss-20b,context,ucwvc8_cd7898c9fc,ucwvc8,1,PASS,FAIL,false positive,"The page’s lang attribute is ""EN"" but the content is Dutch, so the primary language tag does not match the page’s default language."
+openai/gpt-oss-20b,context,ucwvc8_0f73e7179e,ucwvc8,1,PASS,FAIL,false positive,The html element's lang attribute uses an invalid primary language tag (eng) that does not match the default page language.
+openai/gpt-oss-20b,context,ucwvc8_b64d767d87,ucwvc8,1,PASS,FAIL,false positive,The html element’s lang attribute is invalid and does not match the page’s default language.
+qwen/qwen3.8-27b,basic,36b590_3bb6b76d2d,36b590,1,FAIL,PASS,false negative,"The page does not contain any programmatic error identification mechanisms (such as aria-describedby or field-level error messages) that would trigger the requirement for WCAG 3.3.1; the generic error message is not programmatically associated with the input fields in a way that fails the specific technical requirements of this criterion, and no other error identification elements are present."
+qwen/qwen3.8-27b,basic,5effbb_98f0638a03,5effbb,1,FAIL,PASS,false negative,"The link text 'Workshop' is adjacent to a descriptive sentence, providing sufficient context to understand the link's purpose."
+qwen/qwen3.8-27b,basic,9bd38c_1527ef7713,9bd38c,1,FAIL,PASS,false negative,"The page contains no instructions that rely solely on sensory characteristics such as shape, color, or position."
+qwen/qwen3.8-27b,basic,b20e66_f34241fb3e,b20e66,1,FAIL,PASS,false negative,The link text 'ACT rules' is descriptive and clearly indicates the purpose of the link.
+qwen/qwen3.8-27b,basic,b20e66_a67cf3bac5,b20e66,1,FAIL,PASS,false negative,"The two links with identical text 'Contact us' lead to equivalent purposes (one direct, one a redirect to the same destination), satisfying the criterion."
+qwen/qwen3.8-27b,basic,b49b2e_79cce8d893,b49b2e,1,FAIL,PASS,false negative,The single heading is sufficiently descriptive of the page content.
+qwen/qwen3.8-27b,basic,b49b2e_acae544ba6,b49b2e,1,FAIL,PASS,false negative,"The heading text 'Weather' provides a meaningful label that is not identical to any form labels or other interface controls, as there are no form elements or controls on the page."
+qwen/qwen3.8-27b,basic,b49b2e_d76e8834b6,b49b2e,1,FAIL,PASS,false negative,The single heading 'Weather' appropriately describes the subject matter of the page content.
+qwen/qwen3.8-27b,basic,c4a8a4_2c1397032a,c4a8a4,1,FAIL,PASS,false negative,The page contains a non-empty <title> element with descriptive text 'Apple harvesting season'.
+qwen/qwen3.8-27b,basic,c4a8a4_1844d7bce8,c4a8a4,1,FAIL,PASS,false negative,"The page contains a <title> element with non-empty text, satisfying the requirement for a descriptive page title."
+qwen/qwen3.8-27b,basic,c4a8a4_4c72b3b9b0,c4a8a4,1,FAIL,PASS,false negative,The page contains a non-empty <title> element that describes the content.
+qwen/qwen3.8-27b,basic,cc0f0a_9b967559ff,cc0f0a,1,FAIL,PASS,false negative,The page contains no headings or content that requires a descriptive label to understand its purpose.
+qwen/qwen3.8-27b,basic,cc0f0a_1e52060759,cc0f0a,1,FAIL,PASS,false negative,"The page contains no headings or section headings, so the criterion is not applicable."
+qwen/qwen3.8-27b,basic,cc0f0a_fa5104f9bd,cc0f0a,1,FAIL,PASS,false negative,"The page contains no headings, so WCAG 2.4.6 is not applicable."
+qwen/qwen3.8-27b,basic,cc0f0a_3ee841b751,cc0f0a,1,FAIL,PASS,false negative,"The page contains no headings, so this criterion is not applicable."
+qwen/qwen3.8-27b,basic,fd3a94_9ceacbea5d,fd3a94,1,FAIL,PASS,false negative,The two links with identical text are distinguished by their surrounding context ('via chat' and 'by phone').
+qwen/qwen3.8-27b,basic,fd3a94_8dc58c481c,fd3a94,1,FAIL,PASS,false negative,All links have descriptive text within their immediate context that clearly indicates their purpose.
+qwen/qwen3.8-27b,basic,qt1vmo_bac67a5a2a,qt1vmo,1,FAIL,PASS,false negative,The canvas element contains a non-text image but provides an accessible text alternative via the aria-label attribute.
+qwen/qwen3.8-27b,basic,qt1vmo_2f7d82593e,qt1vmo,1,FAIL,PASS,false negative,"The SVG element includes an aria-label and role='img', providing an accessible text alternative for the non-text content."
+qwen/qwen3.8-27b,basic,ucwvc8_b1a2ce0c34,ucwvc8,1,FAIL,PASS,false negative,"The html element has a lang attribute set to 'da', satisfying the requirement."
+qwen/qwen3.8-27b,basic,ucwvc8_6616b9ffd7,ucwvc8,1,FAIL,PASS,false negative,"The HTML document has a valid lang attribute set to 'nl', which correctly identifies the primary language of the page as Dutch."
+qwen/qwen3.8-27b,basic,ucwvc8_61b97f4871,ucwvc8,1,FAIL,PASS,false negative,The html element has a lang attribute set to 'en'.
+qwen/qwen3.8-27b,basic,5effbb_2eb4856e68,5effbb,1,PASS,FAIL,false positive,"The element with role='link' is not a valid hyperlink and does not have a clear, discernible purpose in context as required by WCAG 2.4.4."
+qwen/qwen3.8-27b,basic,9bd38c_6edd8b8ec9,9bd38c,1,PASS,FAIL,false positive,"The text instruction relies solely on spatial location ('on the right') to identify the button, which is not perceivable without visual characteristics."
+qwen/qwen3.8-27b,basic,9bd38c_e871d671f9,9bd38c,1,PASS,FAIL,false positive,"The page instructs users to interact with a button located 'below this paragraph', relying on spatial positioning (a sensory characteristic) rather than a text label or link to identify the target."
+qwen/qwen3.8-27b,basic,9bd38c_5c97d7f0e0,9bd38c,1,PASS,FAIL,false positive,"The text 'Find the menu on the right' uses a spatial reference ('right') to describe the location of the menu, which is not accessible to non-visual users."
+qwen/qwen3.8-27b,basic,9bd38c_432e113b02,9bd38c,1,PASS,FAIL,false positive,"The page uses a CSS transform to rotate text, which relies on visual orientation and may be difficult for users with cognitive or visual disabilities to read without assistance, violating the requirement to not rely solely on sensory characteristics."
+qwen/qwen3.8-27b,basic,9bd38c_82e2fbab97,9bd38c,1,PASS,FAIL,false positive,"The instruction 'Click the round button' uses a visual characteristic (shape) to identify the button, which is not provided as a non-visual alternative."
+qwen/qwen3.8-27b,basic,9bd38c_dcc4ce96f7,9bd38c,1,PASS,FAIL,false positive,"The instruction relies on spatial relationships ('on the right') and visual cues without providing a non-visual alternative, and the text is hidden from non-visual users via CSS positioning."
+qwen/qwen3.8-27b,basic,9bd38c_4be9e2292a,9bd38c,1,PASS,FAIL,false positive,The page instructs the user to identify a button by its color ('green') and the text reference is hidden from assistive technologies.
+qwen/qwen3.8-27b,basic,9bd38c_ba67863826,9bd38c,1,PASS,FAIL,false positive,"The text 'Find the navigation on the right' relies on sensory characteristics (spatial location) to reference the navigation element, which is not perceivable to all users without visual orientation."
+qwen/qwen3.8-27b,basic,9bd38c_b1ea0d4d1b,9bd38c,1,PASS,FAIL,false positive,The text 'Click the button' instructs the user by a specific sensory characteristic (clicking) rather than describing the action or location in a way accessible to all users.
+qwen/qwen3.8-27b,basic,aizyf1_ca563b842b,aizyf1,1,PASS,FAIL,false positive,The link contains only the text 'placeholder' which does not convey its purpose in isolation.
+qwen/qwen3.8-27b,basic,b20e66_9ccf7853c2,b20e66,1,PASS,FAIL,false positive,"The page contains multiple links with the identical name 'Contact us' that do not serve an equivalent purpose or lead to the same destination context in a way that distinguishes them for non-visual users, violating the requirement for unique link purposes when names are identical."
+qwen/qwen3.8-27b,basic,b20e66_2594532c98,b20e66,1,PASS,FAIL,false positive,"The two links have identical text 'Contact us' but point to different URLs, making it impossible for assistive technology users to distinguish their specific purposes from the link name alone."
+qwen/qwen3.8-27b,basic,b20e66_6f97807f55,b20e66,1,PASS,FAIL,false positive,"Two links with identical text 'Contact us' lead to different destinations (contact page vs careers/contact page), violating the requirement that identical link names must serve an equivalent purpose."
+qwen/qwen3.8-27b,basic,b20e66_d6b244548c,b20e66,1,PASS,FAIL,false positive,"The links have identical text but point to different URLs that are not equivalent (one has a trailing slash), making their purpose ambiguous in context."
+qwen/qwen3.8-27b,basic,b20e66_2283add599,b20e66,1,PASS,FAIL,false positive,"Links with the identical name 'Contact us' lead to different pages (about/contact, admissions/contact, and about/contact), which may not serve an equivalent purpose as required by WCAG 2.4.9."
+qwen/qwen3.8-27b,basic,b20e66_bf3cbb86a6,b20e66,1,PASS,FAIL,false positive,The two elements have identical accessible names 'Contact Us' but link to different pages with potentially different purposes.
+qwen/qwen3.8-27b,basic,b49b2e_8a83ca4460,b49b2e,1,PASS,FAIL,false positive,"The element with role 'heading' is not contained within a valid heading element (h1-h6) and lacks a proper parent structure, violating the requirement for headings to be programmatically determinable as part of the document structure."
+qwen/qwen3.8-27b,basic,b49b2e_910c888124,b49b2e,1,PASS,FAIL,false positive,"The page lacks a proper <h1> element and relies on an off-screen ARIA heading, which is a poor practice for structural semantics and does not meet the intent of providing clear, context-appropriate headings."
+qwen/qwen3.8-27b,basic,c4a8a4_2f9709573b,c4a8a4,1,PASS,FAIL,false positive,"The <title> element is located in the <body> instead of the <head>, making it invalid HTML and potentially causing it to be ignored by assistive technologies."
+qwen/qwen3.8-27b,basic,c4a8a4_85469fd266,c4a8a4,1,PASS,FAIL,false positive,"The HTML document is missing a <title> element in the <head>, which is required for WCAG 2.4.2."
+qwen/qwen3.8-27b,basic,cc0f0a_1a9ad65124,cc0f0a,1,PASS,FAIL,false positive,"The page lacks a main heading (h1) to describe the content, which is required by WCAG 2.4.6 to help users understand the context of the form controls."
+qwen/qwen3.8-27b,basic,cc0f0a_39a5a085f5,cc0f0a,1,PASS,FAIL,false positive,"The label is hidden from assistive technology using aria-hidden=true, making it invisible to screen readers despite being referenced by aria-labelledby."
+qwen/qwen3.8-27b,basic,cc0f0a_1d7c2f68ba,cc0f0a,1,PASS,FAIL,false positive,"The label 'First name:' is not associated with a form input field, but incorrectly references a paragraph element."
+qwen/qwen3.8-27b,basic,e88epe_59911c86fd,e88epe,1,PASS,FAIL,false positive,The canvas element contains non-text content (a star) but lacks an accessible text alternative such as an aria-label or fallback content.
+qwen/qwen3.8-27b,basic,e88epe_918a4aecd3,e88epe,1,PASS,FAIL,false positive,The canvas element contains non-text content but lacks a text alternative (such as a title or aria-label) to describe its purpose or content.
+qwen/qwen3.8-27b,basic,fd3a94_c6927fede2,fd3a94,1,PASS,FAIL,false positive,"Two links with the identical text 'About us' point to the same URL but are presented as distinct actions ('Learn more' vs 'get in touch'), making their purpose ambiguous to users relying on link names."
+qwen/qwen3.8-27b,basic,fd3a94_e0d32d9583,fd3a94,1,PASS,FAIL,false positive,"Two links with identical text 'About us' serve different purposes (one goes to a page, the other redirects), making the link purpose ambiguous in context."
+qwen/qwen3.8-27b,basic,fd3a94_91abed1247,fd3a94,1,PASS,FAIL,false positive,"Two links have the identical name 'About us' but serve different purposes (one leads to the main page, the other to a copy), making their purpose ambiguous in context."
+qwen/qwen3.8-27b,basic,fd3a94_19d5c2888e,fd3a94,1,PASS,FAIL,false positive,The two links with the identical text 'Contact us' do not have enough context in their surrounding text to distinguish their different purposes.
+qwen/qwen3.8-27b,basic,fd3a94_228c0a3d78,fd3a94,1,PASS,FAIL,false positive,"Two links with identical text 'ACT rules' are not distinguishable in context, violating the requirement that link purpose be clear."
+qwen/qwen3.8-27b,basic,fd3a94_547d69dca1,fd3a94,1,PASS,FAIL,false positive,The link lacks a clear purpose in context as it contains only generic text and no href attribute.
+qwen/qwen3.8-27b,basic,fd3a94_ea07736554,fd3a94,1,PASS,FAIL,false positive,"The two links have identical text 'Contact Us' but lead to different pages, making it impossible for assistive technology users to determine their distinct purposes from the link text alone."
+qwen/qwen3.8-27b,basic,off6ek_9fa4aaa257,off6ek,1,PASS,FAIL,false positive,The div element uses an invalid language tag 'invalid' which does not conform to BCP 47 language subtags required by WCAG 3.1.2.
+qwen/qwen3.8-27b,basic,qt1vmo_4629221e66,qt1vmo,1,PASS,FAIL,false positive,"The SVG element contains meaningful non-text content (a star shape) but lacks an accessible text alternative such as a title, aria-label, or fallback content."
+qwen/qwen3.8-27b,basic,qt1vmo_9f373a7eca,qt1vmo,1,PASS,FAIL,false positive,"The canvas element contains non-text content (a drawing) but lacks alternative text such as a title, aria-label, or fallback content to describe it for assistive technologies."
+qwen/qwen3.8-27b,basic,qt1vmo_d5ce893931,qt1vmo,1,PASS,FAIL,false positive,The SVG element contains a conflicting aria-label ('star') that overrides the accessible name provided by the parent anchor tag's aria-label ('W3C Website').
+qwen/qwen3.8-27b,basic,ucwvc8_941efb7368,ucwvc8,1,PASS,FAIL,false positive,The <html> element is missing the required lang attribute to specify the language of the page.
+qwen/qwen3.8-27b,basic,ucwvc8_dbc6a8459d,ucwvc8,1,PASS,FAIL,false positive,The <html> element is missing the lang attribute to specify the default language of the page.
+qwen/qwen3.8-27b,basic,ucwvc8_0f73e7179e,ucwvc8,1,PASS,FAIL,false positive,The html element uses an invalid language code 'eng' instead of a valid BCP 47 tag like 'en'.
+qwen/qwen3.8-27b,context,36b590_a51e05dc7b,36b590,1,FAIL,PASS,false negative,The error message 'Invalid value for age' clearly identifies the field and the cause of the error in visible text.
+qwen/qwen3.8-27b,context,5effbb_bf3ba787eb,5effbb,1,FAIL,PASS,false negative,The accessible name 'More' clearly describes the link's purpose in context.
+qwen/qwen3.8-27b,context,5effbb_98f0638a03,5effbb,1,FAIL,PASS,false negative,The link text 'Workshop' is sufficiently descriptive when combined with the surrounding paragraph that details the specific workshop event.
+qwen/qwen3.8-27b,context,5effbb_43730455b6,5effbb,1,FAIL,PASS,false negative,"The link text combined with the surrounding heading 'Ulysses' clearly conveys that the links provide the book in different formats (HTML, EPUB, Plain text)."
+qwen/qwen3.8-27b,context,5effbb_45d884e81c,5effbb,1,FAIL,PASS,false negative,The link text 'Download' combined with the table row context 'Ulysses' clearly describes the purpose of the link.
+qwen/qwen3.8-27b,context,b20e66_a67cf3bac5,b20e66,1,FAIL,PASS,false negative,"Both links with the name 'Contact us' resolve to the same resource, as the second link is an instant redirect to the first."
+qwen/qwen3.8-27b,context,c4a8a4_4c72b3b9b0,c4a8a4,1,FAIL,PASS,false negative,The title 'University of Arkham' describes the organization and context of the page content.
+qwen/qwen3.8-27b,context,fd3a94_9ceacbea5d,fd3a94,1,FAIL,PASS,false negative,"Although the links have identical names, the surrounding text explicitly clarifies that they lead to different contact methods (chat vs phone), satisfying the condition that visual/programmatic information allows users to distinguish the resources."
+qwen/qwen3.8-27b,context,qt1vmo_2f7d82593e,qt1vmo,1,FAIL,PASS,false negative,The SVG element has an accessible name 'W3C' that accurately describes the W3C logo depicted in the graphic.
+qwen/qwen3.8-27b,context,qt1vmo_bac67a5a2a,qt1vmo,1,FAIL,PASS,false negative,The canvas element has an appropriate aria-label that serves an equivalent purpose to the non-text content.
+qwen/qwen3.8-27b,context,5effbb_771c36b996,5effbb,1,PASS,FAIL,false positive,The link text 'this product' is ambiguous and does not clearly describe the purpose of the link without relying heavily on resolving a demonstrative reference.
+qwen/qwen3.8-27b,context,5effbb_ca563b842b,5effbb,1,PASS,FAIL,false positive,The link text 'placeholder' does not describe the purpose of the link.
+qwen/qwen3.8-27b,context,9bd38c_6edd8b8ec9,9bd38c,1,PASS,FAIL,false positive,"The text uses the visual reference 'on the right' to identify the button, and no non-visual alternative instruction is provided."
+qwen/qwen3.8-27b,context,9bd38c_e871d671f9,9bd38c,1,PASS,FAIL,false positive,"The text 'button below this paragraph' uses a visual reference ('below') to identify the button, but the button's accessible name ('Howdy') does not include 'below', and no other non-visual identifier is present."
+qwen/qwen3.8-27b,context,9bd38c_5c97d7f0e0,9bd38c,1,PASS,FAIL,false positive,The instruction 'Find the menu on the right' identifies content using a visual reference without a non-visual alternative.
+qwen/qwen3.8-27b,context,9bd38c_09eef7b7b2,9bd38c,1,PASS,FAIL,false positive,The text identifies a menu by its visual shape ('triangle menu') without providing a non-visual reference or alternative identifier.
+qwen/qwen3.8-27b,context,9bd38c_4b4ad8012c,9bd38c,1,PASS,FAIL,false positive,The text uses the visual reference 'circle' to identify an element that does not contain that word in its accessible name or visible text.
+qwen/qwen3.8-27b,context,9bd38c_dcc4ce96f7,9bd38c,1,PASS,FAIL,false positive,"The text uses 'on the right' to identify the button, which is a visual reference not present in the button's accessible name or visible text, and no non-visual alternative is provided."
+qwen/qwen3.8-27b,context,9bd38c_ba67863826,9bd38c,1,PASS,FAIL,false positive,The text 'Find the navigation on the right' uses a visual reference ('right') to identify content without providing a non-visual alternative that identifies the same content without relying on spatial orientation.
+qwen/qwen3.8-27b,context,9bd38c_b1ea0d4d1b,9bd38c,1,PASS,FAIL,false positive,"The text 'Click the button' uses a visual reference to identify the button, but the button's accessible name 'Howdy' does not contain the word 'button', and no alternative non-visual reference is provided."
+qwen/qwen3.8-27b,context,aizyf1_ca563b842b,aizyf1,1,PASS,FAIL,false positive,The link accessible name 'placeholder' is generic and does not describe the link's purpose.
+qwen/qwen3.8-27b,context,b20e66_4b5fcfab90,b20e66,1,PASS,FAIL,false positive,Two links with the same accessible name 'Contact us' point to different resources.
+qwen/qwen3.8-27b,context,b20e66_2283add599,b20e66,1,PASS,FAIL,false positive,Links with the identical accessible name 'Contact us' resolve to different resources (one to /about/contact.html and another to /admissions/contact.html).
+qwen/qwen3.8-27b,context,b49b2e_14ecbd9d65,b49b2e,1,PASS,FAIL,false positive,The heading 'A' does not describe the topic of the following definition list content.
+qwen/qwen3.8-27b,context,c4a8a4_2f9709573b,c4a8a4,1,PASS,FAIL,false positive,"The title element is in the body instead of the head, so the page lacks a valid document title."
+qwen/qwen3.8-27b,context,cc0f0a_39a5a085f5,cc0f0a,1,PASS,FAIL,false positive,"The label is aria-hidden, so the textbox has no accessible name to describe its purpose."
+qwen/qwen3.8-27b,context,e88epe_59911c86fd,e88epe,1,PASS,FAIL,false positive,"The canvas element is informative (drawing a star related to the 'Happy new year' text) but is ignored by assistive technologies because it lacks an accessible name, violating the requirement that ignored non-text content be purely decorative."
+qwen/qwen3.8-27b,context,e88epe_9f5f371883,e88epe,1,PASS,FAIL,false positive,"The SVG element is excluded from the accessibility tree but displays a star, which is informative content rather than purely decorative."
+qwen/qwen3.8-27b,context,e88epe_918a4aecd3,e88epe,1,PASS,FAIL,false positive,"The visible canvas element has no accessible name or role and is not identified as purely decorative, failing the non-text content requirement."
+qwen/qwen3.8-27b,context,fd3a94_e0d32d9583,fd3a94,1,PASS,FAIL,false positive,Two links with the same name 'About us' resolve to different resources without indicating equivalence.
+qwen/qwen3.8-27b,context,fd3a94_91abed1247,fd3a94,1,PASS,FAIL,false positive,Two links share the accessible name 'About us' in the same context but resolve to different resources without visual indication of equivalence.
+qwen/qwen3.8-27b,context,fd3a94_b55973d2f8,fd3a94,1,PASS,FAIL,false positive,"Two links with the identical name 'Call us' resolve to different resources and are distinguished by surrounding text for sighted users, creating an ambiguity for screen reader users regarding their specific purpose."
+qwen/qwen3.8-27b,context,fd3a94_19d5c2888e,fd3a94,1,PASS,FAIL,false positive,Two links with the identical name 'Contact us' appear in the same context and point to different resources without clarifying text to distinguish them.
+qwen/qwen3.8-27b,context,fd3a94_228c0a3d78,fd3a94,1,PASS,FAIL,false positive,"Two links with the identical accessible name 'ACT rules' in the same context resolve to different, non-equivalent resources without distinguishing visual context."
+qwen/qwen3.8-27b,context,fd3a94_ea07736554,fd3a94,1,PASS,FAIL,false positive,"Two links with the identical accessible name 'Contact Us' resolve to different resources, and the surrounding text does not become part of the accessible name to distinguish them for screen reader users."
+qwen/qwen3.8-27b,context,off6ek_61c507e0aa,off6ek,1,PASS,FAIL,false positive,The span declares lang='en' but contains only French text.
+qwen/qwen3.8-27b,context,qt1vmo_9f373a7eca,qt1vmo,1,PASS,FAIL,false positive,"The visible canvas element drawing a star lacks an accessible name (such as aria-label), so screen reader users cannot perceive its content."
+qwen/qwen3.8-27b,context,ucwvc8_80e6225b05,ucwvc8,1,PASS,FAIL,false positive,The html lang attribute is set to French but the page content is in English.

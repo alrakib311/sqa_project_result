@@ -1,0 +1,4 @@
+model,cases,basic_right_context_wrong,context_right_basic_wrong,p_value,significant_at_0.05
+openai/gpt-oss-120b,165,16,39,0.0026672623828598026,yes
+openai/gpt-oss-20b,165,25,32,0.42704285650325524,no
+qwen/qwen3.8-27b,165,14,38,0.0011951203200073481,yes

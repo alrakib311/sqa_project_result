@@ -1,0 +1,11 @@
+approach,items_to_check,problems_found,recall
+Axe-core + person reviews what it flags,10.0,5 of 49,0.10204081632653061
+Alfa (fully automated) + person reviews what it flags,44.0,17 of 49,0.3469387755102041
+QualWeb + person reviews what it flags,31.0,13 of 49,0.2653061224489796
+Equal Access Accessibility Checker + person reviews what it flags,0.0,0 of 49,0.0
+openai/gpt-oss-120b (Basic) + person reviews what it flags,66.0,26 of 49,0.5306122448979592
+openai/gpt-oss-120b (Context-aware) + person reviews what it flags,71.0,40 of 49,0.8163265306122449
+openai/gpt-oss-20b (Basic) + person reviews what it flags,49.0,21 of 49,0.42857142857142855
+openai/gpt-oss-20b (Context-aware) + person reviews what it flags,76.0,38 of 49,0.7755102040816326
+qwen/qwen3.8-27b (Basic) + person reviews what it flags,67.0,27 of 49,0.5510204081632653
+qwen/qwen3.8-27b (Context-aware) + person reviews what it flags,67.0,39 of 49,0.7959183673469388
