@@ -1,0 +1,67 @@
+model,prompt_type,case_id,rule_id,run,binary_label,prediction,error_type,reason
+openai/gpt-oss-20b,basic,5effbb_98f0638a03,5effbb,1,FAIL,PASS,false negative,The link text 'Workshop' is sufficiently descriptive when combined with the surrounding paragraph context.
+openai/gpt-oss-20b,basic,5effbb_98f0638a03,5effbb,2,FAIL,PASS,false negative,Link text clearly indicates its purpose.
+openai/gpt-oss-20b,basic,9bd38c_e25c4256ff,9bd38c,1,FAIL,PASS,false negative,"No content relies solely on sensory characteristics such as color, size, or orientation."
+openai/gpt-oss-20b,basic,9bd38c_83cffb1ea6,9bd38c,1,FAIL,PASS,false negative,No content relies on sensory characteristics.
+openai/gpt-oss-20b,basic,9bd38c_e25c4256ff,9bd38c,2,FAIL,PASS,false negative,No content relies solely on sensory characteristics for meaning.
+openai/gpt-oss-20b,basic,9bd38c_83cffb1ea6,9bd38c,2,FAIL,PASS,false negative,No sensory characteristics convey information that is not available through other means.
+openai/gpt-oss-20b,basic,aizyf1_b130285915,aizyf1,1,FAIL,PASS,false negative,Link text is descriptive and unique.
+openai/gpt-oss-20b,basic,aizyf1_b130285915,aizyf1,2,FAIL,PASS,false negative,All links have descriptive text that conveys purpose.
+openai/gpt-oss-20b,basic,b20e66_a9c292b40e,b20e66,1,FAIL,PASS,false negative,Both links provide clear purpose via visible text or aria-label.
+openai/gpt-oss-20b,basic,b20e66_a9c292b40e,b20e66,2,FAIL,PASS,false negative,All links have discernible text or aria-label that conveys purpose.
+openai/gpt-oss-20b,basic,b49b2e_d76e8834b6,b49b2e,1,FAIL,PASS,false negative,"The page uses a heading to identify a section, meeting the criterion."
+openai/gpt-oss-20b,basic,b49b2e_d76e8834b6,b49b2e,2,FAIL,PASS,false negative,Heading exists and no form controls require labels.
+openai/gpt-oss-20b,basic,b49b2e_6000a70ba2,b49b2e,2,FAIL,PASS,false negative,"The page includes a heading with role=""heading"" and aria-level, meeting the requirement."
+openai/gpt-oss-20b,basic,c4a8a4_4c72b3b9b0,c4a8a4,1,FAIL,PASS,false negative,The page has a title element providing a meaningful title.
+openai/gpt-oss-20b,basic,c4a8a4_4c72b3b9b0,c4a8a4,2,FAIL,PASS,false negative,The page has a proper title element.
+openai/gpt-oss-20b,basic,c4a8a4_1844d7bce8,c4a8a4,2,FAIL,PASS,false negative,"The page has a single, descriptive title element."
+openai/gpt-oss-20b,basic,cc0f0a_9b967559ff,cc0f0a,1,FAIL,PASS,false negative,The label element contains meaningful text and correctly labels the input.
+openai/gpt-oss-20b,basic,cc0f0a_fa5104f9bd,cc0f0a,1,FAIL,PASS,false negative,The label is correctly associated with the input using aria-labelledby.
+openai/gpt-oss-20b,basic,cc0f0a_9b967559ff,cc0f0a,2,FAIL,PASS,false negative,The input has an associated label element.
+openai/gpt-oss-20b,basic,cc0f0a_fa5104f9bd,cc0f0a,2,FAIL,PASS,false negative,The input has an aria-labelledby attribute referencing an element that provides a label.
+openai/gpt-oss-20b,basic,fd3a94_8dc58c481c,fd3a94,1,FAIL,PASS,false negative,"Link text is supported by descriptive context, meeting Link Purpose (In Context)."
+openai/gpt-oss-20b,basic,fd3a94_8dc58c481c,fd3a94,2,FAIL,PASS,false negative,Each link’s purpose is clear from the surrounding text.
+openai/gpt-oss-20b,basic,off6ek_5b88bdc5f7,off6ek,1,FAIL,PASS,false negative,"The page declares the primary language and correctly specifies the French phrase with lang=""fr""."
+openai/gpt-oss-20b,basic,off6ek_ffcbd35493,off6ek,1,FAIL,PASS,false negative,All text parts have appropriate lang attributes.
+openai/gpt-oss-20b,basic,off6ek_ffcbd35493,off6ek,2,FAIL,PASS,false negative,All parts have appropriate lang attributes
+openai/gpt-oss-20b,basic,off6ek_5b88bdc5f7,off6ek,2,FAIL,PASS,false negative,"The page declares English as the primary language and correctly marks the French phrase with lang=""fr""."
+openai/gpt-oss-20b,basic,qt1vmo_2f7d82593e,qt1vmo,1,FAIL,PASS,false negative,SVG has aria-label providing accessible name.
+openai/gpt-oss-20b,basic,qt1vmo_bac67a5a2a,qt1vmo,1,FAIL,PASS,false negative,Canvas has an aria-label providing a text alternative.
+openai/gpt-oss-20b,basic,qt1vmo_2f7d82593e,qt1vmo,2,FAIL,PASS,false negative,The SVG has an aria-label providing a text alternative.
+openai/gpt-oss-20b,basic,qt1vmo_bac67a5a2a,qt1vmo,2,FAIL,PASS,false negative,Canvas has an aria-label providing text alternative.
+openai/gpt-oss-20b,basic,ucwvc8_b1a2ce0c34,ucwvc8,1,FAIL,PASS,false negative,The page specifies a language using the lang attribute on the html element.
+openai/gpt-oss-20b,basic,ucwvc8_6616b9ffd7,ucwvc8,1,FAIL,PASS,false negative,"Page declares language with lang=""nl"" on the html element."
+openai/gpt-oss-20b,basic,ucwvc8_b1a2ce0c34,ucwvc8,2,FAIL,PASS,false negative,The page declares its language with the lang attribute on the html element.
+openai/gpt-oss-20b,basic,ucwvc8_6616b9ffd7,ucwvc8,2,FAIL,PASS,false negative,The page has a lang attribute on the html element specifying the language.
+openai/gpt-oss-20b,basic,b20e66_bf3cbb86a6,b20e66,1,PASS,FAIL,false positive,"Both links have identical text but different destinations, violating the link purpose requirement."
+openai/gpt-oss-20b,basic,c4a8a4_85469fd266,c4a8a4,1,PASS,FAIL,false positive,No <title> element in the document head provides a page title
+openai/gpt-oss-20b,basic,c4a8a4_85469fd266,c4a8a4,2,PASS,FAIL,false positive,The page lacks a <title> element in the document head
+openai/gpt-oss-20b,basic,cc0f0a_1d7c2f68ba,cc0f0a,1,PASS,FAIL,false positive,Label is not associated with a form control
+openai/gpt-oss-20b,basic,cc0f0a_1d7c2f68ba,cc0f0a,2,PASS,FAIL,false positive,"The <label> is not associated with a form control, violating the labeling requirement."
+openai/gpt-oss-20b,basic,e88epe_918a4aecd3,e88epe,1,PASS,FAIL,false positive,Canvas element has no accessible description.
+openai/gpt-oss-20b,basic,e88epe_918a4aecd3,e88epe,2,PASS,FAIL,false positive,The <canvas> element has no text alternative.
+openai/gpt-oss-20b,basic,fd3a94_c6927fede2,fd3a94,1,PASS,FAIL,false positive,Both links have identical text and the context does not provide enough information to distinguish their purposes.
+openai/gpt-oss-20b,basic,qt1vmo_4629221e66,qt1vmo,1,PASS,FAIL,false positive,The SVG graphic lacks a text alternative.
+openai/gpt-oss-20b,basic,qt1vmo_4629221e66,qt1vmo,2,PASS,FAIL,false positive,The SVG graphic lacks an accessible name or alternative text.
+openai/gpt-oss-20b,basic,ucwvc8_941efb7368,ucwvc8,1,PASS,FAIL,false positive,The <html> element lacks a lang attribute specifying the page language.
+openai/gpt-oss-20b,context,36b590_a51e05dc7b,36b590,2,FAIL,PASS,false negative,Error message indicates the cause of the error in visible text.
+openai/gpt-oss-20b,context,5effbb_98f0638a03,5effbb,1,FAIL,PASS,false negative,The link text 'Workshop' combined with the surrounding paragraph clearly indicates its purpose.
+openai/gpt-oss-20b,context,5effbb_98f0638a03,5effbb,2,FAIL,PASS,false negative,Link text and surrounding paragraph clearly describe the link’s purpose.
+openai/gpt-oss-20b,context,aizyf1_b130285915,aizyf1,1,FAIL,PASS,false negative,All links have descriptive text that explains their purpose.
+openai/gpt-oss-20b,context,b49b2e_d76e8834b6,b49b2e,1,FAIL,PASS,false negative,The h1 “Weather” adequately describes the following content about weather and business hours.
+openai/gpt-oss-20b,context,cc0f0a_9b967559ff,cc0f0a,1,FAIL,PASS,false negative,"The label text ""Menu"" appropriately describes the purpose of the textbox."
+openai/gpt-oss-20b,context,off6ek_5b88bdc5f7,off6ek,1,FAIL,PASS,false negative,"The French phrase is correctly marked with lang=""fr"" matching its primary language."
+openai/gpt-oss-20b,context,off6ek_5b88bdc5f7,off6ek,2,FAIL,PASS,false negative,The span’s French language matches the French text it contains.
+openai/gpt-oss-20b,context,qt1vmo_2f7d82593e,qt1vmo,1,FAIL,PASS,false negative,The SVG image has an aria-label that accurately describes its content.
+openai/gpt-oss-20b,context,qt1vmo_2f7d82593e,qt1vmo,2,FAIL,PASS,false negative,The SVG’s accessible name “W3C” accurately describes the image’s content.
+openai/gpt-oss-20b,context,ucwvc8_6616b9ffd7,ucwvc8,2,FAIL,PASS,false negative,The page language is set to Dutch and all content is in Dutch.
+openai/gpt-oss-20b,context,9bd38c_ba67863826,9bd38c,1,PASS,FAIL,false positive,The instruction uses visual reference words without providing a non-visual reference to the navigation links.
+openai/gpt-oss-20b,context,9bd38c_ba67863826,9bd38c,2,PASS,FAIL,false positive,The paragraph uses visual reference words to identify the navigation but provides no non-visual instruction or inclusion of those words in the nav’s content.
+openai/gpt-oss-20b,context,e88epe_918a4aecd3,e88epe,1,PASS,FAIL,false positive,"The visible canvas has no accessible name and no role, so it is not decorative and violates WCAG 1.1.1."
+openai/gpt-oss-20b,context,e88epe_918a4aecd3,e88epe,2,PASS,FAIL,false positive,"The visible canvas is ignored and not marked decorative, so it may convey content that is inaccessible."
+openai/gpt-oss-20b,context,e88epe_41452bcdbc,e88epe,2,PASS,FAIL,false positive,"The SVG has a role of img and an accessible name, so it is not decorative."
+openai/gpt-oss-20b,context,off6ek_61c507e0aa,off6ek,1,PASS,FAIL,false positive,"The span has lang=""en"" but its text is not in English."
+openai/gpt-oss-20b,context,off6ek_61c507e0aa,off6ek,2,PASS,FAIL,false positive,"The <span> has lang=""en"" but contains French text."
+openai/gpt-oss-20b,context,qt1vmo_4629221e66,qt1vmo,1,PASS,FAIL,false positive,The SVG has no accessible name but serves content.
+openai/gpt-oss-20b,context,qt1vmo_d5ce893931,qt1vmo,2,PASS,FAIL,false positive,"The SVG’s accessible name ""star"" does not convey the link’s purpose to go to the W3C website."
+openai/gpt-oss-20b,context,ucwvc8_cd7898c9fc,ucwvc8,1,PASS,FAIL,false positive,"The page’s lang attribute is ""EN"" but the content is Dutch, so the primary language tag does not match the page’s default language."

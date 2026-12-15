@@ -1,0 +1,3 @@
+model,prompt,cases_all_runs_agree_%,fleiss_kappa,majority_vote_accuracy,majority_vote_fpr
+openai/gpt-oss-20b,Basic,92.0,0.8015873015873017,0.5625,0.20833333333333334
+openai/gpt-oss-20b,Context-aware,84.0,0.6799999999999999,0.8409090909090909,0.17391304347826086

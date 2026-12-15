@@ -32,6 +32,10 @@ basic vs context-aware prompt. Positive class = violation present.
   about 0.65. The improvement is statistically significant for the two larger models.
 - **Model size matters:** for the small 20B model, context also raised the false-positive rate
   (0.24 → 0.33), so its overall improvement is not significant.
+- **Reliability (gpt-oss-20b, 52 balanced cases, 2 runs):** basic answers were more stable across runs
+  (92% of cases identical, Fleiss' κ = 0.80) than context-aware answers (84%, κ = 0.68), but context-aware
+  answers were far more accurate (0.79 vs 0.56 per run; 0.84 vs 0.56 by majority vote). Context trades
+  some run-to-run stability for much higher accuracy.
 - **Practical role, triage:** a reviewer who checks the items flagged by a context-aware model
   (67–76 of 165) finds 78–82% of the violations; reviewing everything the tools flag finds at most 35%.
 
@@ -85,12 +89,14 @@ Reasoning effort was set to `low` for gpt-oss and thinking was disabled for Qwen
 | Experiment | Design | Answers |
 |---|---|---|
 | A: accuracy | 3 models × 2 prompts × 165 cases × 1 run | 990 |
-| B: reliability | gpt-oss-20b × 2 prompts × 52 cases (4 per rule, balanced) × 3 runs | 312 |
+| B: reliability | gpt-oss-20b × 2 prompts × 52 cases (4 per rule, balanced: 26 with a violation, 26 without) × 2 runs; run 1 reused from Experiment A | 204 |
 | Tool baseline | axe-core 4.14.1, Alfa 0.118.0, QualWeb 3.0.0, IBM Equal Access 3.1.42-rc.0 on the same cases, from the published W3C ACT implementation reports | – |
 
 **Metrics.** Accuracy, precision, recall, F1 and false-positive rate (positive class = violation).
 Basic and context-aware prompting are compared per model with an exact McNemar test paired by case.
-Reliability is measured as the share of cases on which all runs agree and as Fleiss' kappa.
+Reliability is measured as the share of cases on which both runs agree and as Fleiss' kappa. A third run
+was planned but not completed: the provider's free tier limits this model to 100 requests per day, so
+Experiment B uses two runs (50 of the 52 cases have both runs).
 
 ## Repository structure
 
@@ -122,9 +128,9 @@ python run_experiment.py --base-url https://api.groq.com/openai/v1 --api-key-env
   --model openai/gpt-oss-20b,openai/gpt-oss-120b,qwen/qwen3.8-27b \
   --runs 1 --workers 3 --sleep 5 --out results/raw_results.csv
 
-# Experiment B (reuses run 1 from Experiment A)
+# Experiment B (reuses run 1 from Experiment A; --runs 3 adds a third run where quota allows)
 python run_experiment.py --base-url https://api.groq.com/openai/v1 --api-key-env GROQ_API_KEY \
-  --model openai/gpt-oss-20b --pilot 4 --runs 3 --workers 1 --sleep 5 \
+  --model openai/gpt-oss-20b --pilot 4 --runs 2 --workers 1 --sleep 5 \
   --reuse-from results/raw_results.csv --out results_reliability/raw_results.csv
 
 # Tables and figures
@@ -139,7 +145,8 @@ stops sending to a model that reaches its daily limit; run the same command agai
 
 - Few test cases per rule (7–20), and the test cases are short synthetic pages rather than real websites.
 - The ACT test cases are public, so the models may have seen them during training.
-- Experiment A uses a single run per condition at temperature 0.7; Experiment B measures run-to-run variation.
+- Experiment A uses a single run per condition at temperature 0.7; Experiment B measures run-to-run
+  variation with two runs on one model only.
 - Cases that require viewing images or media were excluded.
 - Tool results come from the tools' published W3C implementation reports; "cannot tell" (deferred to
   manual review) is counted as not detected.
